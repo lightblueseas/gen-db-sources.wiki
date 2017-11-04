@@ -2,6 +2,6 @@
 
 The model class have the following name convention:
 
-- for template files: 'tmpl'
-- for package names:'pckn'
-- for source generation package names: 'sgpn' 
+- the template files  have the prefix: 'tmpl'
+- the package names have the suffix:'PackageName'
+- the source generation package names have the prefix: 'sgpn' 
